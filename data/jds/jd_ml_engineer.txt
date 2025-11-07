@@ -1,0 +1,5 @@
+id: ml_engineer_01
+role: "Machine Learning Engineer - GenAI & RAG"
+requirements:
+  must_have_skills: [Python, LLMs, RAG, Vector Databases, FastAPI]
+  nice_to_have_skills: [LangChain, HuggingFace, Ollama]

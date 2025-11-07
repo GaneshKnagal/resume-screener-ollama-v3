@@ -1,0 +1,17 @@
+Candidate 2
+Email: candidate2@example.com
+
+SUMMARY
+Data Scientist with predictive modeling, analytics, and SQL expertise.
+
+EXPERIENCE
+Performed business analytics and created forecasting models.
+
+PROJECTS
+Customer churn prediction; revenue forecasting model.
+
+EDUCATION
+B.Tech in Data Science
+
+SKILLS
+Python, SQL, Statistics, Pandas, Scikit-learn, PowerBI, Tableau

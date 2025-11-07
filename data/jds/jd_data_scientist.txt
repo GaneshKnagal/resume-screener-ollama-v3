@@ -1,0 +1,5 @@
+id: data_scientist_01
+role: "Data Scientist - Business Insights"
+requirements:
+  must_have_skills: [Python, SQL, Statistics, Machine Learning]
+  nice_to_have_skills: [Tableau, PowerBI, Cloud Platforms]

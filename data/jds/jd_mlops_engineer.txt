@@ -1,0 +1,5 @@
+id: mlops_engineer_01
+role: "MLOps Engineer - Model Deployment & Monitoring"
+requirements:
+  must_have_skills: [Docker, Kubernetes, CI/CD, Model Serving Frameworks]
+  nice_to_have_skills: [AWS, GCP, Terraform]

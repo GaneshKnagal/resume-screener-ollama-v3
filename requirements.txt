@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pydantic
+pydantic-settings
+requests
+pdfminer.six
+python-docx
+numpy

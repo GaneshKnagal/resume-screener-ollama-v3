@@ -1,0 +1,17 @@
+Candidate 3
+Email: candidate3@example.com
+
+SUMMARY
+MLOps Engineer focused on CI/CD, Kubernetes, and scalable deployments.
+
+EXPERIENCE
+Deployed ML models into Kubernetes and automated observability.
+
+PROJECTS
+Kubeflow pipelines; Prometheus/Grafana monitoring stack.
+
+EDUCATION
+B.Tech in Information Technology
+
+SKILLS
+Docker, Kubernetes, CI/CD, Model Serving, AWS, Terraform

@@ -1,0 +1,17 @@
+Candidate 1
+Email: candidate1@example.com
+
+SUMMARY
+Machine Learning Engineer with LLM integration and RAG pipeline development.
+
+EXPERIENCE
+Built production-grade LLM apps and vector search pipelines.
+
+PROJECTS
+RAG chatbot; document QA system.
+
+EDUCATION
+M.Tech in Computer Science
+
+SKILLS
+Python, LLMs, RAG, FastAPI, Vector DB, LangChain, HuggingFace
